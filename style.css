@@ -20,9 +20,19 @@
 }
 
 .sidebar {
-    background-color: blue;
+    background-color: rgb(194, 241, 206);
     grid-column: 1/2;
     grid-row: 1/3;
+
+    display: grid;
+    grid-template-rows: 1fr 3fr 8fr;
+    gap: 20px;
+}
+
+.sidebar-menus {
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+
 }
 
 .content {
