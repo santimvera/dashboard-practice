@@ -83,6 +83,11 @@
     padding: 0 32px;
 }
 
+.username p {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
 .garage-icon {
     width: 32px;
     height: 32px;
@@ -99,7 +104,8 @@
 }
 
 .add-car-btn {
-    padding: 8px 24px;
+    padding: 12px 32px;
+    font-size: 1.1rem;
     border: none;
     border-radius: 999px;
     background-color: var(--green-700);
@@ -135,6 +141,11 @@
 .sidebar-title img {
     width: 40px;
     height: 40px;
+}
+
+.sidebar-title p {
+    font-size: 1.75rem;
+    font-weight: bold;
 }
 
 .sidebar-menus {
