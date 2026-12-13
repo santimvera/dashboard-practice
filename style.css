@@ -17,6 +17,60 @@
 
     grid-column: 2/3;
     grid-row: 1/2;
+
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    grid-template-rows: 2fr 3fr;
+}
+
+.my-searchbar {
+    grid-column: 1 / -1;
+
+    grid-row: 1 / 2;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 16px;
+    padding: 0 32px;
+}
+
+.search-icon {
+    display: flex;
+    cursor: pointer;
+}
+
+.my-searchbar input {
+    flex: 1;
+    max-width: 800px;
+    height: 36px;
+    padding: 0 16px;
+
+    border: none;
+    border-radius: 999px;
+    background-color: #e2e8f0;
+    font-size: 1rem;
+}
+
+.my-searchbar input:focus {
+    outline: 2px solid #1992d4;
+
+}
+
+
+
+
+.username {
+    grid-column: 1/2;
+    grid-row: 2/2;
+
+}
+
+.menus {
+    grid-column: 2/2;
+    grid-row: 2/2;
+
 }
 
 .sidebar {
