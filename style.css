@@ -124,9 +124,11 @@
 
 .sidebar-menus {
     display: grid;
-    grid-template-columns: auto 1fr;  /* icon column only as wide as the icon */
+    grid-template-columns: auto 1fr;
+    /* icon column only as wide as the icon */
     align-items: center;
-    gap: 16px 12px;                   /* 16px between rows, 12px between icon and text */
+    gap: 16px 12px;
+    /* 16px between rows, 12px between icon and text */
     padding: 0 16px;
 }
 
@@ -139,4 +141,54 @@
     background-color: green;
     grid-column: 2/3;
     grid-row: 2/3;
+
+    display: grid;
+    grid-template-rows: 1fr;
+    grid-template-columns: 2fr 1fr;
+
+
+}
+
+.my-cars {
+
+    background-color: rgb(39, 85, 39);
+    grid-column: 1/2;
+    grid-row: 1/-1;
+
+    display: grid;
+    grid-template-rows: auto 1fr;   /* title as tall as its text, cards get the rest */
+    gap: 16px;
+    padding: 24px;
+}
+
+.cars-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);   /* 2 equal columns */
+    grid-template-rows: repeat(3, 1fr);      /* 3 equal rows */
+    gap: 24px;
+}
+
+.car-card {
+    background-color: white;
+    border-left: 8px solid #f0b429;   /* yellow stripe like the example */
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.car-card p {
+    color: #555;
+}
+
+
+.announcements {
+
+    background-color: rgb(180, 190, 180);
+    grid-column: 2/3;
+    grid-row: 1/-1;
+
 }
