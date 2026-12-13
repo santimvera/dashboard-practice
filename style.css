@@ -70,11 +70,29 @@
     padding: 0 32px;
 }
 
-.menus {
-    grid-column: 2/2;
-    grid-row: 2/2;
-
+.header .menus {
+    grid-column: 2/3;
+    grid-row: 2/3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
+
+.add-car-btn {
+    padding: 8px 24px;
+    border: none;
+    border-radius: 999px;
+    background-color: #1992d4;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.add-car-btn:hover {
+    background-color: #127fbf;
+}
+
+
 
 .sidebar {
     background-color: rgb(194, 241, 206);
